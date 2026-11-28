@@ -1,0 +1,18 @@
+{
+  "name": "Thumbnail Designer",
+  "short_name": "Thumbnail",
+  "lang": "ur-Latn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071612",
+  "theme_color": "#09251f",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
